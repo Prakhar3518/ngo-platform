@@ -26,7 +26,7 @@
 
 ## Overview
 
-**Sewa** (Hindi: *सेवा* — meaning "service") is a full-stack-ready frontend platform built to streamline NGO-volunteer coordination. NGOs can track targeted villages, manage volunteers, and browse field reports. Volunteers can view their assigned tasks, upload photos and documents, and update task statuses in real time.
+**Sewa** (Hindi: *सेवा* — meaning "service") is a full-stack-ready platform built to streamline NGO-volunteer coordination. NGOs can track targeted villages, manage volunteers, and browse field reports. Volunteers can view their assigned tasks, upload photos and documents, and update task statuses in real time.
 
 The frontend is fully wired to a Node.js/Express backend via a clean API service layer and includes AI-powered document Q&A (RAG) over uploaded village reports.
 
